@@ -28,7 +28,7 @@ To do that, we will use a chrome extension called ModHeader that allows us to mo
 ## Testing Logged In User
 Whenever a user is logged in, the `utorid` is added to the request via Weblogin and we set a cookie on the user computer to track that the user has logged in. By using ModHeader to send the `utorid` header we can mimic this process and ensure a cookie is created. 
 
-If you want to test the user flow a logged in user,** make sure ModHeader is running**. 
+If you want to test the user flow a logged in user, **make sure ModHeader is running**. 
 
 ## Testing Logged Out User
 If you want to test the user flow for a user who is not logged in, **turn off ModHeader**. _However_, if you just had ModHeader running, then you may have already set a cookie for the logged in user and thus connected might appear as a logged in user. The easiest thing to do is to open an incognito window and test with that as it will have no saved cookies. 
