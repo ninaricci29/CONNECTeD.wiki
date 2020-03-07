@@ -13,6 +13,23 @@ In express, we have the `cookie-parser` package installed that allows are to cre
 * `cookie-value` is what the cookie is set to ie the utorid of the user 
 
 # How can a read a cookie on the front end
-TO DO 
+The `AuthenticationService` contains helper methods that you can use to retrieve the cookie data and check if a user is logged in. 
+First, create a method that calls the service like so:
+````
+        methods:{
+            isLoggedIn(){
+                return AuthenticationService.userIsLoggedIn(this.utorid);
+            }
+        }
+````
 
+Then you can all the created method within your html template. 
+````
+<b-button v-if="isLoggedIn()" class="btn-sm">
+````
 
+If you want to retrieve the `utorid` cookie directly within the JavaScript of a Vue file, you can use `$cookies.get('utorid')`. 
+
+If you need to update or change the value of a cookie in the front end (for example, if you want to set it to null so the user is no longer logged in) you can use `$cookies.set('cookie_name', 'new_value)`.
+
+You can read the [ `vue-cookies` documentation](https://www.npmjs.com/package/vue-cookies) for more information about working with cookies in vue. 
