@@ -47,6 +47,33 @@ User.findAll({
 Once you have an instance of a model, it's easy to remove this instance from the database with `destroy`. 
 For example, given that `jane` is an instance of the User model, then `await jane.destroy();` will remove all information about jane from the Users table. 
 
-# Associations
+# Associations ( 1 to Many)
+In a database you want to create associations between tables. For example, if you want to keep track of which projects belong to which users, you want a way to connect projects to user. If a project only has one user, you can add a `user_id` column on the projects table to keep track of the id of the user who created the project. This is a **one-to-many relationship** - a project has **one** user but a user has **many** projects. 
+````
+const Project = sequelize.define('Project', /* ... */);
+const User = sequelize.define('User', /* ... */);
+
+Project.belongsTo(User); // each project belongs to one user
+User.hasMany(Project) // a user has many projects
+````
+
+When you explicitly define the association between the tables, Sequelize automatically generates helper methods. For projects it creates the `getUser()`  method which lets you retrieve the projects's user. Likewise, for a user, Sequelize creates the `getProjects()` method which returns all the projects associated with the user. 
+
+In the background, what Sequelize does is read the projects table to determine the `user_id` associated with that project. With that user_id, it is able to return the associated user when you call `getUser()`. When you call `jane.getProjects()`, sequelize looks at the projects table and finds all the projects that have `user_id` set to jane's id and returns an array of these projects. 
+
+# Associations ( Many to Many)
+If a project has users working on it, and each user is working on multiple projects you have a **many-to-many relationship**. A project has **many** users and a user has **many** projects. You can not store this information within a column in either projects table or users table since there are a variable number of users and projects. Thus you have to create a new table called `UsersProjects` which keeps track of all user and project pairs. 
+````
+const Project = sequelize.define('Projects', /* ... */);
+const User = sequelize.define(User', /* ... */);
+const User_Project = sequelize.define('User_Project', {}, {timestamps: false} )  // keep track of user, project pairs
+
+User.belongsToMany(Project, {through: User_Project}); // each project has many users and this info is in UserProject
+Project.belongsToMany(User, {through: User_Project});
+````
+
+When you explicitly define the association between the tables, Sequelize automatically generates helper methods. For projects it creates the `getUsers()`  method which lets you retrieve the projects's users. Likewise, for a user, Sequelize creates the `getProjects()` method which returns all the projects associated with the user. 
+
+In the background, what Sequelize does is read the UserProject table to determine the `user_id`'s associated with that project. With that user_id, it is able to return the associated users when you call `getUsers()`. When you call `jane.getProjects()`, Sequelize looks at the UserProjects table and finds all the projects that have `user_id` set to jane's id and returns an array of these projects.
 
 # Searching an Association
