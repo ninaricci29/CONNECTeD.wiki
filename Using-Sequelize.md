@@ -20,6 +20,10 @@ You can create an instance like so: `const jane = await User.create({ utorid: 'j
 
 `create` takes in a hash that contains all the data that needs to go into the table. In this case, it takes in the utorid and name of the user. It will then add an entry to the user table with that information. 
 
+## Importing models
+All models and tables are exports by the `server/src/models/index.js` file. If you want to access a model or table within another file (ex: `ProfileController.js`) you will have to import the model into the file like so:
+`const Project = require('../models').Project` where `../models` is the path to the `models/index.js` file from the current file. 
+
 # Simple Searches of a table
 You can get all entries of a table with `const users = await User.findAll();`. 
 
