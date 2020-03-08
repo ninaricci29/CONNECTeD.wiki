@@ -77,3 +77,48 @@ When you explicitly define the association between the tables, Sequelize automat
 In the background, what Sequelize does is read the UserProject table to determine the `user_id`'s associated with that project. With that user_id, it is able to return the associated users when you call `getUsers()`. When you call `jane.getProjects()`, Sequelize looks at the UserProjects table and finds all the projects that have `user_id` set to jane's id and returns an array of these projects.
 
 # Searching an Association
+You can search using where on associations as well. For example, if you want to find all of a user projects that have an id of 1, 2, or 3 you can do: `jane.getProjects({ where:  {[Op.or]: [1, 2, 3]} })`
+
+If you want to search through all Users and Projects and not just a particular user or project you can use `include` keyword. For example, let's find all users who have a project id of 1, 2, or 3. You can do a search on users, and use 
+include with model Project, to search with projects associated with users. 
+````
+User.findAll({                
+  include: {                  
+    model: Project,           // specify which model you want to join with the Users table
+    where: {                  //this where applies to the projects table 
+       id: {
+          [Op.or]: [1, 2, 3]  // find all projects who id is 1 OR 2 OR 3 
+       }
+    }
+  }
+})
+````
+
+This would return an array of Users, where each user had an array of projects. 
+````
+[{
+  "name": "John Doe",        // John Doe is the user
+  "id": 1,
+  "projects": [{             // This is a list of John Doe's Projects
+    "name": "Project 1",
+    "id": 1,                 // Notice that the projects id is 1
+  }]
+}, 
+{
+  "name": "Jane Doe",
+  "id": 2,
+  "projects": [{
+    "name": "Project 1",
+    "id": 1,
+  }]
+}, 
+{
+  "name": "Bob Doe",
+  "id": 3,
+  "projects": [{
+    "name": "Project 2",
+    "id": 2,
+  }]
+}]
+````
+In the backend, Sequelize is just going a complicated query where it first finds all projects with an `id` equal to 1, 2, or 3 and then it finds the users associated with these projects using the `UsersProject`'s table. This could be a complicated query to write in SQL but sequelize allows us to abstract away the complicated details. 
