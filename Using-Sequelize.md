@@ -76,6 +76,12 @@ When you explicitly define the association between the tables, Sequelize automat
 
 In the background, what Sequelize does is read the UserProject table to determine the `user_id`'s associated with that project. With that user_id, it is able to return the associated users when you call `getUsers()`. When you call `jane.getProjects()`, Sequelize looks at the UserProjects table and finds all the projects that have `user_id` set to jane's id and returns an array of these projects.
 
+For example, I can got all of a user projects like so:
+````
+user = await User.findOne({where: {id: user_id}});
+projects = await user.getProjects();
+````
+
 # Searching an Association
 You can search using where on associations as well. For example, if you want to find all of a user projects that have an id of 1, 2, or 3 you can do: `jane.getProjects({ where:  {[Op.or]: [1, 2, 3]} })`
 
