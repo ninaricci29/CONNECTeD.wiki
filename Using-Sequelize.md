@@ -96,9 +96,7 @@ User.findAll({
   include: {                  
     model: Project,           // specify which model you want to join with the Users table
     where: {                  //this where applies to the projects table 
-       id: {
-          [Op.or]: [1, 2, 3]  // find all projects who id is 1 OR 2 OR 3 
-       }
+       id: : [1, 2, 3]  // find all projects who id is 1 OR 2 OR 3 
     }
   }
 })
