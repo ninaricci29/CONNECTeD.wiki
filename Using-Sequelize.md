@@ -87,7 +87,7 @@ projects = await user.getProjects();
 ````
 
 # Searching an Association
-You can search using where on associations as well. For example, if you want to find all of a user projects that have an id of 1, 2, or 3 you can do: `jane.getProjects({ where:  {[Op.or]: [1, 2, 3]} })`
+You can search using where on associations as well. For example, if you want to find all of a user projects that have an id of 1, 2, or 3 you can do: `jane.getProjects({ where:  { id : [1, 2, 3]} })`
 
 If you want to search through all Users and Projects and not just a particular user or project you can use `include` keyword. For example, let's find all users who have a project id of 1, 2, or 3. You can do a search on users, and use 
 include with model Project, to search with projects associated with users. 
