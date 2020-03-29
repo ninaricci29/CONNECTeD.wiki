@@ -28,10 +28,10 @@ Then you can all the created method within your html template.
 <b-button v-if="isLoggedIn()" class="btn-sm">
 ````
 
-If you want to retrieve the `utorid` cookie directly within the JavaScript of a Vue file, you can use `$cookies.get('utorid')`. 
+If you want to retrieve the `utorid` cookie directly within the JavaScript of a Vue file, you can use `this.$cookies.get('utorid')`. 
 
-If you need to update or change the value of a cookie in the front end you can use `$cookies.set('cookie_name', 'new_value)`.
+If you need to update or change the value of a cookie in the front end you can use `this.$cookies.set('cookie_name', 'new_value)`.
 
-You can remove a cookie using `$cookies.remove('cookie_name')`. 
+You can remove a cookie using `this.$cookies.remove('cookie_name')`. 
 
 You can read the [ `vue-cookies` documentation](https://www.npmjs.com/package/vue-cookies) for more information about working with cookies in vue. 
