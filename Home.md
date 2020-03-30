@@ -5,7 +5,7 @@ Contents
 * Feature To-Do List
 * How to Set Up the Repo Locally
   * [Modifying Headers for Local Testing](https://github.com/itsninaricci29/CONNECTeD/wiki/Modifying-Headers-for-Local-Testing)
-* Techincal Architecture Overview
+* [Techincal Architecture Overview](https://github.com/itsninaricci29/CONNECTeD/wiki/Technical-Architecture-Overview)
 * Tech Stack
   * [Using Sequelize](https://github.com/itsninaricci29/CONNECTeD/wiki/Using-Sequelize)
   * [Working with Cookies](https://github.com/itsninaricci29/CONNECTeD/wiki/Working-with-Cookies)
