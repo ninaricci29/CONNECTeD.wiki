@@ -1,1 +1,12 @@
 Welcome to the CONNECTeD wiki!
+
+Contents
+* Contributing to CONNECTeD
+* Feature To-Do List
+* How to Set Up the Repo Locally
+  * [Modifying Headers for Local Testing](https://github.com/itsninaricci29/CONNECTeD/wiki/Modifying-Headers-for-Local-Testing)
+* Techincal Architecture Overview
+* Tech Stack
+  * [Using Sequelize](https://github.com/itsninaricci29/CONNECTeD/wiki/Using-Sequelize)
+  * [Working with Cookies](https://github.com/itsninaricci29/CONNECTeD/wiki/Working-with-Cookies)
+* Design Overview
