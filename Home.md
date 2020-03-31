@@ -1,7 +1,7 @@
 Welcome to the CONNECTeD wiki!
 
 Contents
-* [Contributing to CONNECTeD](https://github.com/itsninaricci29/CONNECTeD/wiki/_new)
+* [Contributing to CONNECTeD](https://github.com/itsninaricci29/CONNECTeD/wiki/Contributing-to-CONNECTeD)
 * Feature To-Do List
 * How to Set Up the Repo Locally
   * [Modifying Headers for Local Testing](https://github.com/itsninaricci29/CONNECTeD/wiki/Modifying-Headers-for-Local-Testing)
