@@ -18,9 +18,9 @@ Are you interested in adding more features to CONNECTeD? Follow the detailed gui
 More information about git branching and other basic git functionalities can be found at [Learn Git](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners).
 
 **STEP 6:** After you have pushed your branch and have made a commit for a feature, make sure to click on the 'Compare and Pull Request' option to create a new pull request. In your pull request description:
-  * explain briefly the changes you have made to the code base
+  * Explain briefly the changes you have made to the code base
   * If you made design changes then add a screenshot of your design. 
   * Have at least one person review your code and make an required changes. 
-  * resolve conflicts (if any)
+  * Resolve conflicts (if any)
 
 Once your code is code reviewed, merge it with master.
