@@ -1,12 +1,12 @@
 # UofT Web login
-Currently on the `csc398dev.utm.utoronto` where our app is running, if a user visits a certain page (ex Register Page), they are **redirected** to UofT web login, where they login using `utorid` and `password`. Then they are redirected back to our site. 
+Currently, on the `csc398dev.utm.utoronto` where our app is running, if a user visits a certain page (ex Register Page), they are **redirected** to UofT web login, where they login using `utorid` and `password`. Then they are redirected back to our site. 
 
 When they are **__redirected__** back to our site, a **custom HTTP header** is added to the request that contains the `utorid` of the user who just logged in. 
 
 We can access this header using `req.headers.utorid`. 
 
 # Local Testing
- To mimic the UofT Web login process locally we need to be able to replicate the **custom HTTP header** _locally_. In other words, we need to be able to receive custom HTTP header's in our requests so that we can mimic the process of a user being redirected to the Web Login page and then the UofT web login page sending our site the `utorid` via a custom HTTP header. 
+ To mimic the UofT Web login process locally, we need to be able to replicate the **custom HTTP header** _locally_. In other words, we need to be able to receive custom HTTP header's in our requests so that we can mimic the process of a user being redirected to the Web Login page and then the UofT web login page sending our site the `utorid` via a custom HTTP header. 
 
 To do that, we will use a chrome extension called ModHeader that allows us to modify headers. Then we will modify our requests headers to send us the custom HTTP header we expect from uoft web login. 
 
