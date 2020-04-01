@@ -1,4 +1,4 @@
-Here are some implementable features for CONNECTeD which would foster collaboration and ease of connectivity. If you would like to help develop any of the following, or have other ideas, see [Contributing to CONNECTED](https://github.com/itsninaricci29/CONNECTeD/wiki/Contributing-to-CONNECTeD).
+Here are some implementable features for CONNECTeD which would foster collaboration and ease of connectivity. If you would like to help develop any of the following, or have other ideas, see [how to contribute](https://github.com/itsninaricci29/CONNECTeD/wiki/Contributing-to-CONNECTeD).
 
 ### Rating System: 
 * Give each user has a score, given by past collaborators. Their rating out of five stars would signal how they work with others.
