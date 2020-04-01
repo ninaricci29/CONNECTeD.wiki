@@ -4,6 +4,7 @@ Contents
 * [Contributing to CONNECTeD](https://github.com/itsninaricci29/CONNECTeD/wiki/Contributing-to-CONNECTeD)
 * [Feature To-Do List](https://github.com/itsninaricci29/CONNECTeD/wiki/To-Do:-New-Features)
 * How to Set Up the Repo Locally
+  * [Clone the repository](https://github.com/itsninaricci29/CONNECTeD/wiki/Clone-the-repository)
   * [Modifying Headers for Local Testing](https://github.com/itsninaricci29/CONNECTeD/wiki/Modifying-Headers-for-Local-Testing)
 * [Techincal Architecture Overview](https://github.com/itsninaricci29/CONNECTeD/wiki/Technical-Architecture-Overview)
 * Tech Stack
