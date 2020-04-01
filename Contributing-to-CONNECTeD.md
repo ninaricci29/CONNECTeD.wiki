@@ -4,7 +4,7 @@ Are you interested in adding more features to CONNECTeD? Follow the detailed gui
 
 **STEP 2:** If you are working on an existing issue, assign the issue to yourself on Github so others know you are working on it. If you are working on a new feature, create an issue and briefly explain the feature you will be adding. Assign the new issue to yourself. 
 
-**STEP 3:** The right way to modify an existing feature or add a new feature to the application, would be by creating a separate branch for each of the features you work on. As you work on a particular feature, make sure you commit your local changes through the branch (for the specific feature), and aren't making changes directly to the master branch.
+**STEP 3:** The right way to modify an existing feature or add a new feature to the application would be by creating a separate branch for each of the features you work on. As you work on a particular feature, make sure you commit your local changes through the branch (for the specific feature), and aren't making changes directly to the master branch.
 
 **STEP 4:** While coding a new feature, you might have questions regarding the implementations of the application.
  * In order to better understand the implementation details and the thinking process refer to [Technical Architecture Overview](https://github.com/itsninaricci29/CONNECTeD/wiki/Technical-Architecture-Overview).
