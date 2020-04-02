@@ -5,6 +5,8 @@ On your GitBash terminal, go into the local repository, and type the following c
 `npm run client`<br />
 `npm run start`<br />
 <br />
+The `npm run client` command compiles all the code in the Vue files into HTML, CSS and JavaScript files which can be served by the server. The `npm run start` command starts the server.<br />
+<br />
 Then on your browser go to the url **http&#58;//localhost:8081/connect/home**, to see the home page. You can navigate to other pages by clicking on the different options in the navigation bar. Whenever you make a change to any of the files in the **client** folder, you will need to `npm run client` again. <br />
 <br />
 If you want to run the application for testing purposes, it would be easier if the **client** and the **server** ran on different ports. To do that, type the following commands on your terminal:<br />
