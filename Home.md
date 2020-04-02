@@ -7,6 +7,7 @@ Contents
   * [Clone the repository](https://github.com/itsninaricci29/CONNECTeD/wiki/Clone-the-repository)
   * [Run the application](https://github.com/itsninaricci29/CONNECTeD/wiki/Run-the-application)
   * [Modifying Headers for Local Testing](https://github.com/itsninaricci29/CONNECTeD/wiki/Modifying-Headers-for-Local-Testing)
+  * [Use DB Browser for your database](https://github.com/itsninaricci29/CONNECTeD/wiki/Install-DB-Browser)
 * [Techincal Architecture Overview](https://github.com/itsninaricci29/CONNECTeD/wiki/Technical-Architecture-Overview)
 * Tech Stack
   * [Using Sequelize](https://github.com/itsninaricci29/CONNECTeD/wiki/Using-Sequelize)
