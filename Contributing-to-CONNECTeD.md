@@ -2,7 +2,7 @@ Are you interested in adding more features to CONNECTeD? Follow the detailed gui
 
 **STEP 1:** Start by forking the CONNECTeD repository to your GitHub account. After you have forked the repository, you should be able to see it in your collection of repositories.
 
-**STEP 2:** If you are working on an existing issue, assign the issue to yourself on Github so others know you are working on it. If you are working on a new feature, create an issue and briefly explain the feature you will be adding. Assign the new issue to yourself. 
+**STEP 2:** If you are working on an existing issue, assign the issue to yourself on GitHub so others know you are working on it. If you are working on a new feature, create an issue and briefly explain the feature you will be adding. Assign the new issue to yourself. You can also create and add labels to these issues, and add issues to certain milestones.
 
 **STEP 3:** The right way to modify an existing feature or add a new feature to the application would be by creating a separate branch for each of the features you work on. As you work on a particular feature, make sure you commit your local changes through the branch (for the specific feature), and aren't making changes directly to the master branch.
 
