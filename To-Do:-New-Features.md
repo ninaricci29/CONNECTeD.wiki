@@ -1,5 +1,9 @@
 Here are some implementable features for CONNECTeD which would foster collaboration and ease of connectivity. If you would like to help develop any of the following, or have other ideas, see [how to contribute](https://github.com/itsninaricci29/CONNECTeD/wiki/Contributing-to-CONNECTeD).
 
+### Development State (Buttons): 
+* Give each project a button (red/yellow/green) depending on whether it's complete, in progress, or halted. 
+* Add a "DevState" column to projects, and then display a colored button based on this parameter.
+
 ### Rating System: 
 * Give each user has a score, given by past collaborators. Their rating out of five stars would signal how they work with others.
 * Construct a Rating model and table. After verifying two users have collaborated on a project with the same id, each can navigate to the other's profile and leave a rating. The "rate user" button should only appear to other users who are confirmed to have collaborated with user in question. This rating is then averaged with all other ratings on the user's profile, and listed on their page. 
