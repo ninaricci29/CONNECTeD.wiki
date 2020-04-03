@@ -14,6 +14,14 @@ ConnectEd was developed with the use of:
 * [Icons](https://fontawesome.com/how-to-use/on-the-web/using-with/vuejs)
 * [Graphics](https://absurd.design/)
 
+### Design Rules
+
+Due to the minimalistic design, the colours chosen are: black, white, gray
+
+_In the future, adding a contrasting colour would redefine the rules. 6:3:1 ratio rule_
+
+
+
 
 ### Vue 
 Each component of the website consisted of its own HTML and scoped CSS. Vue allows the use of components in any page that eliminates duplicate code.
