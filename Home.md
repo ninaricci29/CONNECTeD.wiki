@@ -12,8 +12,6 @@
   * [Use DB Browser for your database](https://github.com/itsninaricci29/CONNECTeD/wiki/Install-DB-Browser)
 * [Techincal Architecture Overview](https://github.com/itsninaricci29/CONNECTeD/wiki/Technical-Architecture-Overview)
 * Tech Stack
-  * Vue Front End
-  * Express Backend
   * [Using Sequelize](https://github.com/itsninaricci29/CONNECTeD/wiki/Using-Sequelize)
   * [Working with Cookies](https://github.com/itsninaricci29/CONNECTeD/wiki/Working-with-Cookies)
   * [File Upload with Multer](https://github.com/itsninaricci29/CONNECTeD/wiki/File-Upload-with-Multer)
