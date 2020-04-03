@@ -21,6 +21,6 @@ Each component of the website consisted of its own HTML and scoped CSS. Vue allo
 `...HTML...` <br/>
 `</template>` <br/>
 
-<style scoped>
-...CSS...
-</style>
+`<style scoped>`<br/>
+`...CSS...`<br/>
+`</style>`<br/>
