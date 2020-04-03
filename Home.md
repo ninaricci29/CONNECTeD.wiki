@@ -1,6 +1,6 @@
-Welcome to the CONNECTeD wiki!
+## Welcome to the CONNECTeD wiki!
 
-Contents
+### Contents
 * [Contributing to CONNECTeD](https://github.com/itsninaricci29/CONNECTeD/wiki/Contributing-to-CONNECTeD)
 * [Feature To-Do List](https://github.com/itsninaricci29/CONNECTeD/wiki/To-Do:-New-Features)
 * How to Set Up the Repo Locally
