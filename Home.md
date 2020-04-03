@@ -17,3 +17,4 @@
   * [Working with Cookies](https://github.com/itsninaricci29/CONNECTeD/wiki/Working-with-Cookies)
   * [File Upload with Multer](https://github.com/itsninaricci29/CONNECTeD/wiki/File-Upload-with-Multer)
 * Design Overview
+  * [Process](https://github.com/itsninaricci29/CONNECTeD/wiki/Design-Process)
