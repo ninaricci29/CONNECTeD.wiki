@@ -21,4 +21,4 @@ Here are some implementable features for CONNECTeD which would foster collaborat
 * Allow for users to be found by identifying details such as their name and student number. 
 
 ### Unsplash API
-* Allow users to pick a high-quality photo from Unsplash
+* Allow users to pick a high-quality photo from Unsplash as the cover photo of their projects.
