@@ -6,6 +6,7 @@
 * How to Set Up the Repo Locally
   * [Clone the repository](https://github.com/itsninaricci29/CONNECTeD/wiki/Clone-the-repository)
   * [Run the application](https://github.com/itsninaricci29/CONNECTeD/wiki/Run-the-application)
+  * [Tips](https://github.com/itsninaricci29/CONNECTeD/wiki/Tips)
 * Testing Tools
   * [Modifying Headers for Local Testing](https://github.com/itsninaricci29/CONNECTeD/wiki/Modifying-Headers-for-Local-Testing)
   * [Use DB Browser for your database](https://github.com/itsninaricci29/CONNECTeD/wiki/Install-DB-Browser)
@@ -18,5 +19,4 @@
   * [File Upload with Multer](https://github.com/itsninaricci29/CONNECTeD/wiki/File-Upload-with-Multer)
 * Design Overview
   * [Process](https://github.com/itsninaricci29/CONNECTeD/wiki/Design-Process)
-  * [Tips](https://github.com/itsninaricci29/CONNECTeD/wiki/Tips)
-  * [ToDo](https://github.com/itsninaricci29/CONNECTeD/wiki/Todo)
+  * [To Do](https://github.com/itsninaricci29/CONNECTeD/wiki/Todo)
