@@ -17,9 +17,9 @@ ConnectEd was developed with the use of:
 ### Vue 
 Each component of the website consisted of its own HTML and scoped CSS. Vue allows the use of components in any page that eliminates duplicate code.
 
-<template>
-...HTML...
-</template>
+`<template>` <br/>
+`...HTML...` <br/>
+`</template>` <br/>
 
 <style scoped>
 ...CSS...
