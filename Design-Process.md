@@ -6,6 +6,6 @@ The design process consisted of developing wireframes, and graphics implemented 
 ### Design Resources
 
 
-[Bootstrap-Vue](https://bootstrap-vue.js.org/)
-[CSS Tricks](https://css-tricks.com/)
-[Icons[(https://fontawesome.com/how-to-use/on-the-web/using-with/vuejs)
+* [Bootstrap-Vue](https://bootstrap-vue.js.org/)
+* [CSS Tricks](https://css-tricks.com/)
+* [Icons](https://fontawesome.com/how-to-use/on-the-web/using-with/vuejs)
