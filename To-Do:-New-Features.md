@@ -1,6 +1,6 @@
 Here are some implementable features for CONNECTeD which would foster collaboration and ease of connectivity. If you would like to help develop any of the following, or have other ideas, see [how to contribute](https://github.com/itsninaricci29/CONNECTeD/wiki/Contributing-to-CONNECTeD).
 
-### Project State (Buttons): 
+### Project State Buttons: 
 * Give each project a button (red/yellow/green) depending on whether it's complete, in progress, or halted. 
 * Add a "DevState" column to projects, and then display a colored button based on this parameter.
 
