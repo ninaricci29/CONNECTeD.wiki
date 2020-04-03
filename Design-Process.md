@@ -14,6 +14,7 @@ ConnectEd was developed with the use of:
 * [Icons](https://fontawesome.com/how-to-use/on-the-web/using-with/vuejs)
 * [Graphics](https://absurd.design/)
 
+
 ### Vue 
 Each component of the website consisted of its own HTML and scoped CSS. Vue allows the use of components in any page that eliminates duplicate code.
 
@@ -24,3 +25,4 @@ Each component of the website consisted of its own HTML and scoped CSS. Vue allo
 `<style scoped>`<br/>
 `...CSS...`<br/>
 `</style>`<br/>
+
