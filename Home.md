@@ -18,3 +18,5 @@
   * [File Upload with Multer](https://github.com/itsninaricci29/CONNECTeD/wiki/File-Upload-with-Multer)
 * Design Overview
   * [Process](https://github.com/itsninaricci29/CONNECTeD/wiki/Design-Process)
+  * [Tips](https://github.com/itsninaricci29/CONNECTeD/wiki/Tips)
+  * [ToDo](https://github.com/itsninaricci29/CONNECTeD/wiki/Todo)
