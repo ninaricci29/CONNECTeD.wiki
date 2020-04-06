@@ -10,6 +10,7 @@
 * Testing Tools
   * [Modifying Headers for Local Testing](https://github.com/itsninaricci29/CONNECTeD/wiki/Modifying-Headers-for-Local-Testing)
   * [Use DB Browser for your database](https://github.com/itsninaricci29/CONNECTeD/wiki/Install-DB-Browser)
+  * [Vue.js devtools](https://github.com/itsninaricci29/CONNECTeD/wiki/Vue.js-devtools)
 * [Techincal Architecture Overview](https://github.com/itsninaricci29/CONNECTeD/wiki/Technical-Architecture-Overview)
 * Tech Stack
   * [Overview](https://github.com/itsninaricci29/CONNECTeD/wiki/Tech-Stack)
