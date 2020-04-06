@@ -24,6 +24,5 @@ logOut(){
 This is in the **NavBar.vue** file. It calls the **loggedOut** action from the store to log the user out by clearing the logged in information of the user, and setting the **utorid** cookie to null.<br />
 
 2. **Express Backend**
- *  create different controllers to organize routes (profile, redirects, projects)
- *       Name each controller Class and its purpose
- *   Sequelize is our database manager that allows us to update and search our database (We have an in-depth sequelize page we can link to)
+ * 
+ *  Our application uses three controllers to organise routes: **ProfilesController.js**, **ProjectsController.js** and **RedirectController.js**.
