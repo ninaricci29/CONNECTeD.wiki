@@ -11,8 +11,10 @@ The following is an overview of the Tech Stack for this application:
 }
 ```
 This defines the route to the **Search page**  i.e. if this url is visited on the browser then the **Search.vue** file should be rendered on this page where the user can search for projects.<br />
- * Vuex- It's a state management pattern that serves as a centralized store in an application. CONNECTeD uses Vuex to store logged in user data. Here is an example on how to access a Vuex state in a component and call a Vuex defined action.<br />
+ * Vuex- It's a state management pattern that serves as a centralized store in an application. CONNECTeD uses Vuex to store logged in user data. Here is an example on how to access a Vuex state in a component and call a Vuex defined action.
+
 `form.append("userid", this.$store.state.user.id);`<br />
+
 This is in the **PostProjects.vue** file. The statement assigns the **id** of the user (fetched from the store) to **userid**, and appends it to the form.<br />
 ```
 logOut(){
