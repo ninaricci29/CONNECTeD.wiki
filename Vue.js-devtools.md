@@ -3,4 +3,5 @@ This is an extension that you can for free on your browser. You can download the
 * Live-edit data properties
 * See the changes reflected immediately
 * Do time travel debugging for Vuex
-<br />
+
+If you are using VS Code as your IDE, then more information about **Debugging in VS Code** can be found [here](https://vuejs.org/v2/cookbook/debugging-in-vscode.html).
