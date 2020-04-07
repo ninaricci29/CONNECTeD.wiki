@@ -23,8 +23,8 @@ logOut(){
 ```
 This is in the **NavBar.vue** file. It calls the **loggedOut** action from the store to log the user out by clearing the logged in information of the user, and setting the **utorid** cookie to null.<br />
 
-2. **Express Backend**
- *  ConnectEd uses three controllers to organise routes: **ProfilesController.js**, **ProjectsController.js** and **RedirectController.js**. ConnectEd's database manager is Sequelize, which allows the functions in the controller classes to efficiently search, retrieve and delete data from the database. Here is a summary of them.
+# Express Backend
+ConnectEd uses three controllers to organise routes: **ProfilesController.js**, **ProjectsController.js** and **RedirectController.js**. ConnectEd's database manager is Sequelize, which allows the functions in the controller classes to efficiently search, retrieve and delete data from the database. Here is a summary of them.
     * **ProfilesController.js** has functions to create, update and find user profiles in the database. 
     * **ProjectsController.js** has functions to create, update, search and delete user projects in the database. 
     * **RedirectController.js** has functions to redirect users to their profile, or the login page if they are not yet logged in. 
