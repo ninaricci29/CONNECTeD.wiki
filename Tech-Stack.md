@@ -28,7 +28,5 @@ This is in the **NavBar.vue** file. It calls the **loggedOut** action from the s
     * **ProfilesController.js** has functions to create, update and find user profiles in the backend. 
     * **ProjectsController.js** has functions to create, update, search and delete user projects in the backend. 
     * **RedirectController.js** has functions to redirect users to their profile, or the login page if they are not yet logged in. 
- *  **routes.js** is the file that handles requests made to the appropriate controller file for its methods.. Here are some examples. <br />
+ *  **routes.js** is the file that handles requests made to the appropriate controller file for its methods. In the example below, a post request is made to create a new user in our database. <br />
 ``app.post('/connect/create_profile', upload.single('profile_picture'), ProfileController.register)``
-
-  A post request is made to create a new user in our database.
