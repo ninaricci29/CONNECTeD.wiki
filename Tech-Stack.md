@@ -30,5 +30,4 @@ This is in the **NavBar.vue** file. It calls the **loggedOut** action from the s
     * **RedirectController.js** has functions to redirect users to their profile, or the login page if they are not yet logged in. 
  *  **routes.js** is the file that handles requests made to the appropriate controller file for its methods.. Here are some examples. <br />
 ``app.post('/connect/create_profile', upload.single('profile_picture'), ProfileController.register)``
-
-A post request is made to create a new user in our database.
+  A post request is made to create a new user in our database.
