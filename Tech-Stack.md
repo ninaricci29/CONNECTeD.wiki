@@ -26,7 +26,7 @@ This is in the **NavBar.vue** file. It calls the **loggedOut** action from the s
 2. **Express Backend**
  *  ConnectEd uses three controllers to organise routes: **ProfilesController.js**, **ProjectsController.js** and **RedirectController.js**.
 * **ProfilesController.js** is the file that handles requests made to create, update and find user profiles in the backend. Here's an example of how ConnectEd finds a user. <br />
-`  async retrieve (req, res){
+```  async retrieve (req, res){
     try {
       user = await User.findOne({
         where: {
@@ -43,4 +43,4 @@ This is in the **NavBar.vue** file. It calls the **loggedOut** action from the s
       })
     }
   }
-`
+```
