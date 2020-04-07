@@ -1,5 +1,5 @@
 The following is an overview of the Tech Stack for this application: 
-1. **Vue front end**
+# Vue front end
  * Design- Vuetify and Bootstrap were the two main component frameworks used to design the front end of ConnectEd.
  * Vue Router- To handle transitions between pages Vue Router was used, which is the official router for Vue.js. In ConnectEd, the routes were defined in the **index.js** file. Here is an example: <br />
 ```
@@ -24,7 +24,7 @@ logOut(){
 This is in the **NavBar.vue** file. It calls the **loggedOut** action from the store to log the user out by clearing the logged in information of the user, and setting the **utorid** cookie to null.<br />
 
 # Express Backend
-ConnectEd uses three controllers to organise routes: **ProfilesController.js**, **ProjectsController.js** and **RedirectController.js**. ConnectEd's database manager is Sequelize, which allows the functions in the controller classes to efficiently search, retrieve and delete data from the database. Here is a summary of them.
+CONNECTeD uses three controllers to organise routes: **ProfilesController.js**, **ProjectsController.js** and **RedirectController.js**. ConnectEd's database manager is Sequelize, which allows the functions in the controller classes to efficiently search, retrieve and delete data from the database. Here is a summary of them.
 * **ProfilesController.js** has functions to create, update and find user profiles in the database. 
 * **ProjectsController.js** has functions to create, update, search and delete user projects in the database. 
 * **RedirectController.js** has functions to redirect users to their profile, or the login page if they are not yet logged in. 
@@ -33,3 +33,5 @@ ConnectEd uses three controllers to organise routes: **ProfilesController.js**, 
 app.post('/connect/create_profile', 
     upload.single('profile_picture'), ProfileController.register)
 ```
+# Using weblogin
+CONNECTeD uses the **weblogin** service provided by the University of Toronto to authenticate a user's credentials. A user can sign up only if they login through the **weblogin** system. Each time the user wants to either sign up or sign in, the sign-in page redirects the user to the **weblogin** page where the user needs to sign in using their **utorid**. After the authentication process is done, the authentication information is shared with the front end using Vue cookies. A detailed explanation of how to use cookies to obtain user information can be found [here](https://github.com/itsninaricci29/CONNECTeD/wiki/Working-with-Cookies).
