@@ -24,8 +24,11 @@ logOut(){
 This is in the **NavBar.vue** file. It calls the **loggedOut** action from the store to log the user out by clearing the logged in information of the user, and setting the **utorid** cookie to null.<br />
 
 2. **Express Backend**
- *  ConnectEd uses three controllers to organise routes: **ProfilesController.js**, **ProjectsController.js** and **RedirectController.js**. 
-    * **ProfilesController.js** is the file that contains functions to create, update and find user profiles in the backend. 
-    * **ProjectsController.js** is the file that contains functions to create, update, search and delete user projects in the backend. 
-    * **RedirectController.js** is the file that contains functions to redirect users to their profile, or the login page if they are not yet logged in. 
-routes.js is the file that handles requests made to the appropriate controller file for it's methods. 
+ *  ConnectEd uses three controllers to organise routes: **ProfilesController.js**, **ProjectsController.js** and **RedirectController.js**.
+    * **ProfilesController.js** has functions to create, update and find user profiles in the backend. 
+    * **ProjectsController.js** has functions to create, update, search and delete user projects in the backend. 
+    * **RedirectController.js** has functions to redirect users to their profile, or the login page if they are not yet logged in. 
+ *  **routes.js** is the file that handles requests made to the appropriate controller file for its methods.. Here are some examples. <br />
+```app.post('/connect/create_profile', upload.single('profile_picture'), ProfileController.register)
+```
+A post request is made to create a new user in our database.
