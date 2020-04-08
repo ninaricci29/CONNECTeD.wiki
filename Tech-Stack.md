@@ -33,5 +33,6 @@ CONNECTeD uses three controllers to organise routes: **ProfilesController.js**, 
 app.post('/connect/create_profile', 
     upload.single('profile_picture'), ProfileController.register)
 ```
+More information about ConnectEd's database manager can be found [here] (https://github.com/itsninaricci29/CONNECTeD/wiki/Using-Sequelize).
 # Using weblogin
 CONNECTeD uses the **weblogin** service provided by the University of Toronto to authenticate a user's credentials. A user can sign up only if they login through the **weblogin** system. Each time the user wants to either sign up or sign in, the sign-in page redirects the user to the **weblogin** page where the user needs to sign in using their **utorid**. After the authentication process is done, the authentication information is shared with the front end using Vue cookies. A detailed explanation of how to use cookies to obtain user information can be found [here](https://github.com/itsninaricci29/CONNECTeD/wiki/Working-with-Cookies).
