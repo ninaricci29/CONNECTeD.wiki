@@ -13,7 +13,13 @@ An example is when a user registers, data from **Register.vue** is sent as an **
 * Get request- If the client makes an **axios get** request to the server, that means the **client** is requesting for data from the **server**. The **server** then sends data (according to the request) and the front end then renders this data.
 
 An example is when a user tries to search for projects. A request is made from '/connect/search' and the **Search.vue** file in **client** makes an **axios get** request to the server. The **server** then retrieves projects, which have the tags that were entered by the user, from the database and sends this information back to the **client**. This data is then rendered on the search page as project cards.
+
 # Web Login 
+ConnectEd's main goal is to ensure that students are safely meeting and interacting with one another. To accomplish this, we use a proxy to redirect users to UofT Web Login to handle authentication. This helps us confirm that the user is a registered, UofT student. 
+
+When a user sends a web request to login, the request first goes to the proxy server. If a student has already made an account on ConnectEd, the server returns their profile page with all their entered information when they first created their account, along with any projects they may have added. If a student is new to ConnectEd, the server directs them to UofT Web Login before taking them to `'/connect/register'` so they can finish setting up a profile.
+
+
 # Database 
 
 
