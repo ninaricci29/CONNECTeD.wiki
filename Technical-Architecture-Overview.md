@@ -17,7 +17,7 @@ An example is when a user tries to search for projects. A request is made from '
 # Web Login 
 ConnectEd's main goal is to ensure that students are safely meeting and interacting with one another. To accomplish this, we use a **proxy** to redirect users to UofT Web Login to handle authentication. This helps us confirm that the user is a registered, UofT student. 
 
-When a user sends a **web request** to login, the request first goes to the proxy server. If a student has already made an account on ConnectEd, the **server** returns their profile page with all their entered information when they first created their account, along with any projects they may have added. If a student is new to ConnectEd, the **server** directs them to UofT Web Login before taking them to `'/connect/register'` so they can finish setting up a profile. <br />
+When a user sends a **web request** to login, the request first goes to the proxy server. If a student has already made an account on ConnectEd, the **server** returns their profile page with all their entered information when they first created their account, along with any projects they may have added. If a student is new to ConnectEd, the **server** directs them to UofT Web Login before taking them to `'/connect/register'` so they can finish setting up a profile. <br /> <br />
 ![ConnectEd_diagram](https://user-images.githubusercontent.com/55358970/78794759-231c7b80-7982-11ea-80d7-ca9c31d89438.png)
 
 
