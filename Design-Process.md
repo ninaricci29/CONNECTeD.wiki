@@ -10,7 +10,6 @@ _As more versions deploy, it is important to keep updating the wireframes to mai
 ConnectEd was developed with the use of:
 
 * [Bootstrap-Vue](https://bootstrap-vue.js.org/) is the CSS Framework for developing responsive and mobile-first websites. 
-* [CSS Tricks](https://css-tricks.com/) contains content regarding front-end articles that explain in depth what each component can do.
 * [Font Awesome](https://fontawesome.com/how-to-use/on-the-web/using-with/vuejs) is the external library that contains hundreds of free icons to use.
 * [Absurd Illustrations](https://absurd.design/) is the source of the website graphics.
 
@@ -22,6 +21,9 @@ _In the future, adding a contrasting colour would redefine the rules. 6:3:1 rati
 
 [Components and Style](https://github.com/itsninaricci29/CONNECTeD/wiki/Components-and-Style)
 
+### Design Tools
+* [Adobe XD]() is used for wireframes
+* [CSS Tricks](https://css-tricks.com/) contains content regarding front-end articles that explain in depth what each component can do.
 
 ### Vue 
 Each component of the website consisted of its own HTML and scoped CSS. Vue allows the use of components in any page that eliminates duplicate code.
