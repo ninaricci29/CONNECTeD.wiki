@@ -23,7 +23,6 @@ _In the future, adding a contrasting colour would redefine the rules. 6:3:1 rati
 [Components and Style]()
 
 
-
 ### Vue 
 Each component of the website consisted of its own HTML and scoped CSS. Vue allows the use of components in any page that eliminates duplicate code.
 
