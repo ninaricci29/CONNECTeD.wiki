@@ -16,8 +16,9 @@ This defines the route to the **Search page**  i.e. if this url is visited on th
 `form.append("userid", this.$store.state.user.id);`<br />
 
 This is in the **PostProjects.vue** file. The statement assigns the **id** of the user (fetched from the store) to **userid**, and appends it to the form.<br />
-```
+
 As well, we can call Vuex action to login or logout a user. For example: 
+```
 logOut(){
       this.$store.dispatch('loggedOut')
     }
