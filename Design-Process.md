@@ -19,7 +19,7 @@ Due to the minimalistic design, the colours chosen are: black, white, gray
 
 _In the future, adding a contrasting colour would redefine the rules. 6:3:1 ratio rule_
 
-[Components and Style](https://github.com/itsninaricci29/CONNECTeD/wiki/Components-and-Style)
+Review [Components and Style](https://github.com/itsninaricci29/CONNECTeD/wiki/Components-and-Style) for some styles for components that should stay consistent throughout the application.
 
 ### Design Tools
 * [Adobe XD]() is used for wireframes
