@@ -25,6 +25,9 @@ logOut(){
 ```
 This is in the **NavBar.vue** file. It calls the **loggedOut** action from the store to log the user out by clearing the logged in information of the user, and setting the **utorid** cookie to null.<br />
 
+### Serving the Front End
+While the front end is written in Vue, when the code is in production, the express server compiles all Vue code into HTML, CSS, and Javascript and serves these compiled files to the browser. 
+
 # Express Backend
 
 CONNECTeD uses Express, which is a Node.js library, to run the server and create an API the frontend communicates with. Connected defines three controllers to organize API routes: **ProfilesController.js**, **ProjectsController.js** and **RedirectController.js**.  
