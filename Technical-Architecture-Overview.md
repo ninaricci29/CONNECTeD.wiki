@@ -6,7 +6,7 @@ Client code is all stored in the `client` folder of the codebase. The client cod
 An example is when the user is creating a new profile from '/connect/register'.  All the information entered by the user in the form is stored in the data attributes of the **Register.vue** file. An **axios post** request is made to the **server**, where all this information is sent to the back end and a new profile is made for the user. When displaying the profile, an **axios get** request is made to the **server** which sends an **API response** (user information, user projects etc.) back to the client, which is then rendered on the front end.
 
 # Server
-The **server** connects to and updates the database for the application. Depending on the type of request made by the **client**, the server either retrieves information from the database or updates it. The **client** can make two types of requests to the server.
+The **server** connects to and updates the database for the application. It also have an API to handle various data updates and requests from the **client** Depending on the type of request made by the **client**, the server either retrieves information from the database or updates it. The **client** can make two types of requests to the server.
 * Post request- If the **client** makes an **axios post** request to the **server**, then data is being sent to the back end which needs to be saved or updated in the database for the application.
 
 An example is when a user registers. Data from **Register.vue** is sent as an **axios post** request to the **server** and the information of the user is stored in the database and a new profile is created for that user.
@@ -18,7 +18,7 @@ An example is when a user tries to search for projects. A request is made from '
 # Web Login 
 ConnectEd's main goal is to ensure that students are safely meeting and interacting with one another. To accomplish this, we use a **proxy** to redirect users to UofT Web Login to handle authentication. This helps us confirm that the user is a registered, UofT student. 
 
-When a user sends a **web request** to login, the request first goes to the proxy server where the user logins in using WebLogin. Weblogin returns the **utorid** the user who just logged in to the **server**. If a student has already made an account on ConnectEd, the **server** returns their profile page along with any projects they may have added. If a student is new to ConnectEd, the **server** directs them to UofT Web Login to `'/connect/register'` so they can finish setting up a profile. <br /> <br />
+When a user sends a **web request** to login, the request first goes to the proxy server where the user logins in using WebLogin. Weblogin returns the **utorid** the user who just logged in to the **server**. Using the utorid, the server can determine if the student as an account on ConnectEd.  If a student has already made an account on ConnectEd, the **server** returns their profile page along with any projects they may have added. If a student is new to ConnectEd, the **server** directs them to UofT Web Login to `'/connect/register'` so they can finish setting up a profile. <br /> <br />
 ![ConnectEd_diagram](https://user-images.githubusercontent.com/55358970/78794759-231c7b80-7982-11ea-80d7-ca9c31d89438.png)
 
 
