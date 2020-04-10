@@ -13,7 +13,7 @@
   * [Vue.js devtools](https://github.com/itsninaricci29/CONNECTeD/wiki/Vue.js-devtools)
 * [Techincal Architecture Overview](https://github.com/itsninaricci29/CONNECTeD/wiki/Technical-Architecture-Overview)
 * Tech Stack
-  * [Overview](https://github.com/itsninaricci29/CONNECTeD/wiki/Tech-Stack)
+  * [Overview](https://github.com/itsninaricci29/CONNECTeD/wiki/Tech-Stack-Overview)
   * [Using Sequelize](https://github.com/itsninaricci29/CONNECTeD/wiki/Using-Sequelize)
   * [Working with Cookies](https://github.com/itsninaricci29/CONNECTeD/wiki/Working-with-Cookies)
   * [File Upload with Multer](https://github.com/itsninaricci29/CONNECTeD/wiki/File-Upload-with-Multer)
